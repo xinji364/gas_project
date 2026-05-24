@@ -1,0 +1,21 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v536\ARM\ARMCC\Bin'
+Build target 'adc_scan_jqr_sw_Release'
+compiling main.c...
+..\source\app\main.c(237): warning:  #550-D: variable "s_poweroff_charge_feed_div"  was set but never used
+      static uint8_t s_poweroff_charge_feed_div = 0;
+..\source\app\main.c(1198): warning:  #177-D: variable "real_fault_any"  was declared but never referenced
+                          uint8_t real_fault_any = (fault_mask != 0u) ? 1u : 0u;
+..\source\app\main.c(1172): warning:  #177-D: variable "fault_any"  was declared but never referenced
+                      uint8_t fault_any = (fault_mask != 0u) ? 1u : 0u;
+..\source\app\main.c(1701): warning:  #177-D: variable "fault_any"  was declared but never referenced
+                      uint8_t fault_any = (fault_mask != 0u) ? 1u : 0u;
+..\source\app\main.c(57): warning:  #550-D: variable "g_lora_fault_confirm_cnt"  was set but never used
+  static uint8_t  g_lora_fault_confirm_cnt = 0; /* LoRaæ•?éš?è¿?ç»?ç¡?è®?è®?æ•?ï¼?1sèŠ?æ‹?ï¼? */
+..\source\app\main.c(195): warning:  #177-D: function "IsBacklightPowerCutMode"  was declared but never referenced
+  static uint8_t IsBacklightPowerCutMode(void)
+..\source\app\main.c: 6 warnings, 0 errors
+linking...
+Program Size: Code=78436 RO-data=5756 RW-data=3368 ZI-data=25648  
+FromELF: creating hex file...
+".\output\release\application.axf" - 0 Error(s), 6 Warning(s).
+Build Time Elapsed:  00:00:01

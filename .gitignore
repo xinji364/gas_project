@@ -1,0 +1,5 @@
+.claude/
+.trae/
+.vscode/
+build_stdout.txt
+build_stderr.txt

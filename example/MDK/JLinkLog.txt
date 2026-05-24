@@ -1,0 +1,76 @@
+T3A38 000:164.728   SEGGER J-Link V9.40 Log File
+T3A38 000:165.549   DLL Compiled: Apr 30 2026 08:58:07
+T3A38 000:165.557   Logging started @ 2026-05-03 08:43
+T3A38 000:165.562   Process: C:\Keil_v536\UV4\UV4.exe
+T3A38 000:165.715 - 165.567ms 
+T3A38 000:165.732 JLINK_SetWarnOutHandler(...)
+T3A38 000:165.738 - 0.010ms 
+T3A38 000:165.747 JLINK_OpenEx(...)
+T3A38 000:170.819   Firmware: J-Link ARM V8 compiled Nov 28 2014 13:44:46
+T3A38 000:171.833   Firmware: J-Link ARM V8 compiled Nov 28 2014 13:44:46
+T3A38 000:174.328   Hardware: V8.00
+T3A38 000:174.347   S/N: 270676280
+T3A38 000:174.354   OEM: SEGGER
+T3A38 000:174.361   Feature(s): RDI,FlashDL,FlashBP,JFlash,GDBFULL
+T3A38 000:175.576   Bootloader: (FW returned invalid version)
+T3A38 000:176.616   TELNET listener socket opened on port 19021
+T3A38 000:176.716   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T3A38 000:176.792   WEBSRV Webserver running on local port 19080
+T3A38 000:176.861   Looking for J-Link GUI Server exe at: C:\Keil_v536\ARM\Segger\JLinkGUIServer.exe
+T3A38 000:176.915   Looking for J-Link GUI Server exe at: C:\Program Files\SEGGER\JLink_V940\JLinkGUIServer.exe
+T3A38 000:176.935   Forking J-Link GUI Server: C:\Program Files\SEGGER\JLink_V940\JLinkGUIServer.exe
+T3A38 000:216.568   J-Link GUI Server info: "J-Link GUI server V9.40 "
+T3A38 000:224.133 - 58.375ms returns "O.K."
+T3A38 000:224.159 JLINK_GetEmuCaps()
+T3A38 000:224.167 - 0.004ms returns 0xB9FF7BBF
+T3A38 000:224.171 JLINK_TIF_GetAvailable(...)
+T3A38 000:224.321 - 0.150ms 
+T3A38 000:224.326 JLINK_SetErrorOutHandler(...)
+T3A38 000:224.329 - 0.003ms 
+T3A38 000:224.512 JLINK_ExecCommand("ProjectFile = "F:\×ÀÃæ\gastext\55v5\3.19\example\MDK\JLinkSettings.ini"", ...). 
+T3A38 000:254.956   Ref file found at: C:\Keil_v536\ARM\Segger\JLinkDevices.ref
+T3A38 000:255.023   REF file references invalid XML file: C:\Program Files\SEGGER\JLink_V940\JLinkDevices.xml
+T3A38 000:256.317   Device "CORTEX-M0+" selected.
+T3A38 000:256.457 - 31.946ms returns 0x00
+T3A38 000:256.515 JLINK_ExecCommand("Device = HC32L196KCTA", ...). 
+T3A38 000:256.682   Device "CORTEX-M0+" selected.
+T3A38 000:256.781 - 0.267ms returns 0x00
+T3A38 000:256.909   ERROR: Unknown command
+T3A38 000:256.919 JLINK_GetHardwareVersion()
+T3A38 000:256.922 - 0.006ms returns 80000
+T3A38 000:256.926 JLINK_GetDLLVersion()
+T3A38 000:256.929 - 0.002ms returns 94000
+T3A38 000:256.933 JLINK_GetOEMString(...)
+T3A38 000:256.936 JLINK_GetFirmwareString(...)
+T3A38 000:256.939 - 0.003ms 
+T3A38 000:256.945 JLINK_GetDLLVersion()
+T3A38 000:256.948 - 0.002ms returns 94000
+T3A38 000:256.951 JLINK_GetCompileDateTime()
+T3A38 000:256.954 - 0.002ms 
+T3A38 000:256.958 JLINK_GetFirmwareString(...)
+T3A38 000:256.961 - 0.003ms 
+T3A38 000:256.965 JLINK_GetHardwareVersion()
+T3A38 000:256.968 - 0.002ms returns 80000
+T3A38 000:256.972 JLINK_GetSN()
+T3A38 000:256.975 - 0.002ms returns 270676280
+T3A38 000:256.979 JLINK_GetOEMString(...)
+T3A38 000:256.986 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T3A38 000:257.481 - 0.497ms returns 0x00
+T3A38 000:257.486 JLINK_HasError()
+T3A38 000:257.498 JLINK_SetSpeed(50000)
+T3A38 000:257.572 - 0.075ms 
+T3A38 000:257.971 JLINK_HasError()
+T3A38 000:257.982 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T3A38 000:257.994 - 0.011ms returns JLINKARM_RESET_TYPE_NORMAL
+T3A38 000:258.000 JLINK_Reset()
+T3A38 000:258.152 - 0.152ms 
+T3A38 000:258.158 JLINK_GetId()
+T3A38 000:258.419 - 0.260ms returns 0x00000000
+T3A38 000:258.437 JLINK_GetId()
+T3A38 000:258.579 - 0.141ms returns 0x00000000
+T3A38 000:272.235 JLINK_GetFirmwareString(...)
+T3A38 000:272.249 - 0.014ms 
+T3A38 003:074.536 JLINK_Close()
+T3A38 003:087.233 - 12.696ms
+T3A38 003:087.251   
+T3A38 003:087.254   Closed

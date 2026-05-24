@@ -1,0 +1,29 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v536\ARM\ARMCC\Bin'
+Build target 'adc_scan_jqr_sw_Release'
+compiling LORA.c...
+..\source\bsp\LORA.c(41): warning:  #177-D: variable "uart2_dbg_buf"  was declared but never referenced
+  static char     uart2_dbg_buf[UART2_DEBUG_BUF_SIZE];
+..\source\bsp\LORA.c(42): warning:  #177-D: variable "uart2_dbg_len"  was declared but never referenced
+  static uint16_t uart2_dbg_len = 0;
+..\source\bsp\LORA.c: 2 warnings, 0 errors
+compiling main.c...
+..\source\app\main.c(242): warning:  #550-D: variable "s_poweroff_charge_feed_div"  was set but never used
+      static uint8_t s_poweroff_charge_feed_div = 0;
+..\source\app\main.c(1128): warning:  #177-D: variable "real_fault_any"  was declared but never referenced
+                          uint8_t real_fault_any = (fault_mask != 0u) ? 1u : 0u;
+..\source\app\main.c(1105): warning:  #177-D: variable "fault_any"  was declared but never referenced
+                      uint8_t fault_any = (fault_mask != 0u) ? 1u : 0u;
+..\source\app\main.c(1631): warning:  #177-D: variable "fault_any"  was declared but never referenced
+                      uint8_t fault_any = (fault_mask != 0u) ? 1u : 0u;
+..\source\app\main.c(714): warning:  #550-D: variable "is_rstb_reset"  was set but never used
+      uint8_t is_rstb_reset = 0;  /* ????????? RST ??????????????????????????? */
+..\source\app\main.c(57): warning:  #550-D: variable "g_lora_fault_confirm_cnt"  was set but never used
+  static uint8_t  g_lora_fault_confirm_cnt = 0; /* LoRa???????????????????????????1s????????? */
+..\source\app\main.c(187): warning:  #177-D: function "IsBacklightPowerCutMode"  was declared but never referenced
+  static uint8_t IsBacklightPowerCutMode(void)
+..\source\app\main.c: 7 warnings, 0 errors
+linking...
+Program Size: Code=75384 RO-data=5888 RW-data=3312 ZI-data=24536  
+FromELF: creating hex file...
+".\output\release\application.axf" - 0 Error(s), 9 Warning(s).
+Build Time Elapsed:  00:00:01

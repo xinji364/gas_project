@@ -1,0 +1,15 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v536\ARM\ARMCC\Bin'
+Build target 'adc_scan_jqr_sw_Release'
+compiling LORA.c...
+..\source\bsp\LORA.c(44): warning:  #177-D: variable "uart2_dbg_buf"  was declared but never referenced
+  static char     uart2_dbg_buf[UART2_DEBUG_BUF_SIZE];
+..\source\bsp\LORA.c(45): warning:  #177-D: variable "uart2_dbg_len"  was declared but never referenced
+  static uint16_t uart2_dbg_len = 0;
+..\source\bsp\LORA.c(1246): warning:  #177-D: function "Lora_DisableUart2Rx"  was declared but never referenced
+  static void Lora_DisableUart2Rx(void)
+..\source\bsp\LORA.c: 3 warnings, 0 errors
+linking...
+Program Size: Code=78620 RO-data=5756 RW-data=3368 ZI-data=25648  
+FromELF: creating hex file...
+".\output\release\application.axf" - 0 Error(s), 3 Warning(s).
+Build Time Elapsed:  00:00:00
